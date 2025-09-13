@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ranking - Con más tickets esta semana</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #e9f0f7, #fdfdfd);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      padding: 40px;
+      min-height: 100vh;
+      color: #333;
+    }
+
+    h1 {
+      margin-bottom: 25px;
+      font-size: 2rem;
+      font-weight: 600;
+      color: #1a3c6e;
+      text-align: center;
+    }
+
+    .ranking-container {
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+      overflow: hidden;
+      width: 600px;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    th, td {
+      text-align: center;
+      padding: 16px;
+    }
+
+    th {
+      background: #1a3c6e;
+      color: #fff;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    tr {
+      transition: background 0.3s ease;
+    }
+
+    tr:hover {
+      background: rgba(26, 60, 110, 0.05);
+    }
+
+    td {
+      border-bottom: 1px solid #eaeaea;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* Estilos por posición */
+    .gold {
+      font-weight: bold;
+      color: #c9a20b;
+      position: relative;
+    }
+    .gold::before {
+      content: "🥇";
+      margin-right: 6px;
+    }
+
+    .silver {
+      font-weight: 600;
+      color: #a0a0a0;
+    }
+    .silver::before {
+      content: "🥈";
+      margin-right: 6px;
+    }
+
+    .bronze {
+      font-weight: 600;
+      color: #cd7f32;
+    }
+    .bronze::before {
+      content: "🥉";
+      margin-right: 6px;
+    }
+
+    /* Animación */
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <h1>Con más tickets esta semana</h1>
+
+  <div class="ranking-container">
+    <table>
+      <thead>
+        <tr>
+          <th>Posición</th>
+          <th>Nombre</th>
+          <th>Tickets</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="gold">1</td>
+          <td class="gold">Nicol Reyes</td>
+          <td class="gold">5</td>
+        </tr>
+        <tr>
+          <td class="silver">2</td>
+          <td class="silver">Cristal Rivero</td>
+          <td class="silver">1</td>
+        </tr>
+        <tr>
+          <td class="bronze">3</td>
+          <td class="bronze"></td>
+          <td class="bronze"></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</body>
+</html>
